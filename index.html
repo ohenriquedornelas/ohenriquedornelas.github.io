@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Henrique Dornelas | Consórcio de imóveis</title>
+<meta name="description" content="Conta qual imóvel você quer e a parcela que cabe no seu mês. O Henrique procura o grupo e te manda a simulação no WhatsApp.">
+<link rel="canonical" href="https://ohenriquedornelas.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23113527'/%3E%3Cpath d='M12 33L32 15l20 18M19 30v19h26V30' fill='none' stroke='%2333D276' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://ohenriquedornelas.github.io/">
+<meta property="og:title" content="Sua casa própria através do consórcio de imóveis">
+<meta property="og:description" content="Faça a simulação com o Henrique Dornelas e receba no WhatsApp.">
+<meta property="og:image" content="https://ohenriquedornelas.github.io/assets/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#113527">
+<link rel="preload" href="assets/outfit-bold.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Outfit;src:url(assets/outfit-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Outfit;src:url(assets/outfit-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--escuro:#113527;--medio:#1B4A37;--verde:#33D276;--texto-verde:#157A41;--creme:#FCF5E3;--creme2:#F3E9CF;--r:28px;--g:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:71px;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.55 Outfit,system-ui,sans-serif;color:var(--escuro);background:var(--creme);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+.ic{width:1.25em;height:1.25em;flex:none}
+a{color:inherit}
+h1,h2,h3{font-weight:700;letter-spacing:-.025em;line-height:1.04;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,64px)}
+p{text-wrap:pretty}
+.wrap{max-width:1240px;margin:auto;padding-inline:var(--g)}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:14px 30px;border:0;border-radius:99px;background:var(--verde);color:var(--escuro);font:700 19px/1.1 Outfit,sans-serif;text-decoration:none;cursor:pointer;transition:transform .18s,background .18s}
+.bt:hover{background:#4be38c;transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+.claro :focus-visible{outline-color:var(--escuro)}
+.escuro{background:var(--escuro);color:#fff}
+
+header{position:sticky;top:0;z-index:20;background:var(--escuro);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px}
+.marca{font-weight:700;font-size:21px;text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
+nav{display:flex;gap:6px}
+nav a{text-decoration:none;font-size:17px;padding:10px 16px;border-radius:99px;color:#dcebe2;transition:background .18s,color .18s}
+nav a:hover{background:var(--medio);color:#fff}
+nav a.on{background:var(--medio);color:var(--verde);font-weight:700}
+header .bt{min-height:44px;padding:10px 22px;font-size:16px}
+
+.hero{position:relative;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#113527 20%,#113527e0 60%,#113527f0),url(assets/casa.webp) center/cover}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.08fr 1fr;min-height:min(780px,calc(100svh - 72px));align-items:center}
+.hero-t{padding-block:56px 72px;position:relative;z-index:3}
+h1{font-size:clamp(56px,8.4vw,124px);letter-spacing:-.045em;line-height:.9}
+h1 b{color:var(--verde);display:block}
+h1 small{display:block;font-size:.31em;font-weight:400;letter-spacing:-.01em;line-height:1.2;margin-top:.55em}
+.pos{display:flex;gap:14px 26px;flex-wrap:wrap;align-items:center}
+.lk{font-weight:700;text-underline-offset:6px;text-decoration-thickness:2px;text-decoration-color:var(--verde);padding:12px 4px}
+.hero p{max-width:27em;margin:26px 0 34px;font-size:20px;color:#dcebe2}
+.hero-f{position:relative;align-self:stretch;min-height:520px}
+.hero-f .disco{position:absolute;left:50%;bottom:-14%;width:min(118%,680px);aspect-ratio:1;border-radius:50%;background:var(--verde);transform:translateX(-50%)}
+.hero-f .eu{position:absolute;left:50%;bottom:0;height:min(94%,700px);width:auto;max-width:none;transform:translateX(-48%)}
+.hero-f .casa{position:absolute;left:-9%;bottom:48px;width:min(48%,270px);border-radius:24px;border:7px solid var(--creme);z-index:2;transform:rotate(-4deg)}
+
+.sonho{padding-block:clamp(64px,8vw,112px)}
+.sonho h2{max-width:15em;margin-bottom:40px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.op{position:relative;border-radius:var(--r);overflow:hidden;min-height:470px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:34px;color:#fff;isolation:isolate}
+.op img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s}
+.op:hover img{transform:scale(1.04)}
+.op::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#113527 12%,#113527cc 42%,#11352700 78%)}
+.op .pos{gap:10px}
+.op .bt{min-height:52px;padding:12px 24px;font-size:18px}
+.op .planta{position:absolute;inset:0;width:100%;height:100%;z-index:-2;background:var(--medio)}
+.op h3{font-size:clamp(40px,5vw,66px)}
+.op p{margin:10px 0 22px;font-size:19px}
+
+.sim{padding-block:clamp(64px,8vw,112px);position:relative;overflow:hidden}
+.sim .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:center}
+.sim h2+p{margin:18px 0 30px;max-width:28em;color:#dcebe2}
+.resumo{display:grid;gap:8px;padding:0;margin:0;list-style:none}
+.resumo button{width:100%;display:flex;align-items:center;gap:14px;text-align:left;border:0;background:none;color:#b9d2c5;font:400 18px Outfit,sans-serif;padding:12px 16px;border-radius:16px;cursor:pointer}
+.resumo button:disabled{cursor:default}
+.resumo button:not(:disabled):hover,.resumo .ag button{background:var(--medio);color:#fff}
+.resumo i{width:26px;height:26px;border-radius:50%;border:3px solid #3f6c58;flex:none}
+.resumo .ok i{border-color:var(--verde);background:var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23113527' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 10.500l3.500 3.500L15 7'/%3E%3C/svg%3E") center/contain}
+.resumo .ag i{border-color:var(--verde)}
+.resumo b{margin-left:auto;color:#fff;text-align:right}
+.mago{background:var(--creme);color:var(--escuro);border-radius:34px;padding:clamp(24px,3.600vw,46px);min-height:510px;display:flex;flex-direction:column;--verde-f:var(--escuro)}
+.mago :focus-visible{outline-color:var(--escuro)}
+.prog{height:8px;border-radius:9px;background:#e4dabd;overflow:hidden;margin-bottom:28px}
+.prog span{display:block;height:100%;background:var(--verde);border-radius:9px;transition:width .35s}
+.mago h3{font-size:clamp(30px,3.400vw,42px);outline:0}
+.mago h3+p{margin-top:10px;color:#3d5c4e}
+.esc{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.esc:not(.um){flex:1}
+.esc.um{grid-template-columns:1fr}
+.esc button{display:flex;align-items:center;gap:16px;min-height:84px;padding:16px 20px;text-align:left;border:2px solid #11352726;border-radius:20px;background:#fff;color:var(--escuro);font:700 20px/1.200 Outfit,sans-serif;cursor:pointer;transition:border-color .15s,background .15s}
+.esc button:hover{border-color:var(--escuro)}
+.esc button[aria-pressed=true]{background:var(--verde);border-color:var(--verde)}
+.esc button svg{width:38px;height:38px;flex:none}
+.esc small{display:block;font-weight:400;font-size:16px;line-height:1.350;margin-top:3px}
+.v{font-weight:700;font-size:clamp(64px,8vw,104px);line-height:1;letter-spacing:-.045em;margin:26px 0 22px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.v i{font-style:normal;font-size:.36em;letter-spacing:-.01em;margin-inline:.14em}
+.v i:first-child{margin-left:0}
+.faixa{display:flex;justify-content:space-between;font-size:16px;color:#3d5c4e;margin-top:8px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:34px;background:none;cursor:pointer;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:linear-gradient(to right,var(--verde) var(--p,30%),#cfc6ab var(--p,30%))}
+input[type=range]::-moz-range-track{height:10px;border-radius:9px;background:#cfc6ab}
+input[type=range]::-moz-range-progress{height:10px;border-radius:9px;background:var(--verde)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-12px;border-radius:50%;background:#fff;border:8px solid var(--verde)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:8px solid var(--verde)}
+.pe{margin-top:auto;padding-top:28px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.volta{border:0;background:none;font:700 18px Outfit,sans-serif;color:var(--escuro);padding:14px 6px;cursor:pointer;text-decoration:underline;text-underline-offset:5px}
+.mago label{font-weight:700;display:block;margin:26px 0 8px}
+.mago input[type=text]{width:100%;height:62px;border-radius:18px;border:2px solid #1135274d;background:#fff;padding:0 20px;font:400 20px Outfit,sans-serif;color:var(--escuro)}
+.mago .nota{font-size:16px;line-height:1.450;margin-top:16px;color:#3d5c4e}
+
+.jeitos{padding-block:clamp(64px,8vw,112px)}
+.jeitos .cab{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.jt{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.jt article{border-radius:var(--r);padding:36px;background:var(--creme2)}
+.jt article:last-child{background:var(--verde)}
+.gr{display:flex;align-items:flex-end;gap:6px;height:130px;margin-bottom:10px}
+.gr i{flex:1;border-radius:6px;background:var(--escuro)}
+.gr i.c{background:none;height:100%;flex:1.800;display:grid;place-items:center}
+.gr i.c svg{width:34px}
+.gl{display:flex;justify-content:space-between;font-size:16px;margin-bottom:26px}
+.jt article{display:flex;flex-direction:column;align-items:flex-start}
+.jt .gr,.jt .gl{width:100%}
+.jt .bt{margin-top:auto;background:var(--escuro);color:#fff}
+.jt .bt:hover{background:var(--medio)}
+.jt p{margin-bottom:26px}
+.jt h3{font-size:34px;margin-bottom:12px}
+
+.passos{padding-block:0 clamp(72px,9vw,128px)}
+.passos h2{margin-bottom:20px}
+.trilha{width:100%;height:auto;display:block;overflow:visible}
+.ps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.ps h3{font-size:28px;margin-bottom:10px}
+
+[hidden]{display:none!important}
+.prova{padding-block:clamp(64px,8vw,112px);overflow:hidden}
+.prova .cab{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}
+.setas{display:flex;gap:10px}
+.setas button{width:56px;height:56px;border-radius:50%;border:2px solid #3f6c58;background:none;color:#fff;font:700 24px Outfit;cursor:pointer}
+.setas button:hover{background:var(--verde);border-color:var(--verde);color:var(--escuro)}
+.car{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-inline:max(var(--g),calc((100vw - 1240px)/2 + var(--g)))}
+.car::-webkit-scrollbar{display:none}
+.cli{flex:0 0 min(340px,80vw);scroll-snap-align:center;background:var(--medio);border-radius:var(--r);overflow:hidden}
+.cli img,.vaga{width:100%;aspect-ratio:4/5;object-fit:cover}
+.vaga{display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;padding:28px;border:3px dashed #5d8f78;border-radius:var(--r) var(--r) 0 0;border-bottom:0;color:#cfe3d8}
+.cli div.t{padding:22px 24px 26px}
+.cli b{display:block;font-size:21px}
+
+.eu-s{padding-block:clamp(64px,8vw,112px)}
+.eu-s .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(18px,6vw,88px);align-items:start}
+.eu-s p{margin:0 0 20px;max-width:34em}
+.eu-s .bt{margin-top:12px}
+
+.duv{background:var(--creme2);padding-block:clamp(64px,8vw,112px)}
+.duv .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:start}
+.duv h2+p{margin:18px 0 28px}
+details{background:var(--creme);border-radius:20px;margin-bottom:12px}
+summary{list-style:none;cursor:pointer;padding:22px 64px 22px 26px;font-weight:700;font-size:20px;position:relative;border-radius:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:26px;top:50%;translate:0 -50%;font-size:30px;line-height:1;color:var(--texto-verde);transition:rotate .2s}
+details[open] summary::after{rotate:45deg}
+details p{padding:0 26px 24px;max-width:38em}
+
+footer{padding-block:56px 48px}
+footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:start}
+footer small{font-size:16px;line-height:1.5;color:#c3d8cd;max-width:40em;display:block}
+footer a.ig{font-weight:700;font-size:22px;text-decoration:none;color:var(--verde)}
+.abas{display:none}
+
+@media(max-width:900px){
+ nav{display:none}
+ .hero .wrap,.sim .wrap,.jeitos .cab,.eu-s .wrap,.duv .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero .wrap{min-height:0}
+ header{position:static}
+ header .wrap{height:60px}
+ html{scroll-padding-top:0;scroll-behavior:auto}
+ .hero-t{padding-block:18px 0}
+ .hero .lk{display:none}
+ .hero p{font-size:18px;line-height:1.45;margin:16px 0 20px}
+ .hero-f{min-height:400px;margin-top:6px}
+ .hero-f .disco{width:min(104%,430px)}
+ .hero-f .eu{height:394px}
+ .hero-f .casa{left:-6px;bottom:26px;width:150px;border-width:5px}
+ .sim .resumo{display:none}
+ .mago{min-height:500px;border-radius:28px;padding:22px 20px;scroll-margin-top:24px}
+ .prog{margin-bottom:22px}
+ .mago .v{margin:20px 0 14px}
+ .esc{margin-top:20px}
+ .pe{padding-top:20px}
+ .pe .bt{padding-inline:22px;font-size:17px}
+ .jt .bt{width:100%;padding-inline:14px;font-size:18px;text-align:center}
+ .jeitos .cab{gap:16px}
+ .ps{grid-template-columns:1fr;gap:30px}
+ .trilha{display:none}
+ .passos h2{margin-bottom:34px}
+ .prova .setas{display:none}
+ header .bt{display:none}
+ .abas{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px;position:fixed;inset:auto 0 0;z-index:30;background:var(--escuro);border-top:1px solid #2b6049;padding:7px 6px calc(7px + env(safe-area-inset-bottom))}
+ .abas a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 2px 6px;border-radius:14px;color:#dcebe2;font-size:13px;line-height:1.200;text-decoration:none}
+ .abas svg{width:25px;height:25px}
+ .abas a.on{background:var(--medio);color:var(--verde);font-weight:700}
+ .abas .z{font-size:12px;background:var(--verde);color:var(--escuro);font-weight:700}
+ footer{padding-bottom:110px}
+}
+@media(max-width:680px){
+ .duo,.jt{grid-template-columns:1fr}
+ .esc{grid-template-columns:1fr 1fr;gap:10px}
+ .esc button{padding:14px;min-height:76px;font-size:18px;gap:12px}
+ .esc:not(.um) button{flex-direction:column;align-items:flex-start;gap:10px}
+ .esc button svg{width:32px;height:32px}
+ .op{min-height:380px;padding:26px}
+ .jt article{padding:28px}
+ .esc:not(.um){flex:none}
+ .esc:not(.um) button{min-height:128px;justify-content:space-between}
+ .mago{min-height:430px}
+ .passos{scroll-margin-top:44px}
+ .ps{counter-reset:p}
+ .ps>div{counter-increment:p;position:relative;padding-left:66px}
+ .ps>div::before{content:counter(p);position:absolute;left:0;top:-6px;width:46px;height:46px;border-radius:50%;background:var(--escuro);color:var(--verde);font-weight:700;font-size:24px;display:grid;place-items:center}
+ .ps>div:not(:last-child)::after{content:"";position:absolute;left:20px;top:48px;bottom:-18px;width:6px;border-radius:6px;background:var(--verde)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .hero-f .eu{animation:sobe .7s cubic-bezier(.2,.8,.2,1) both}
+ .hero-f .disco{animation:cresce .7s cubic-bezier(.2,.8,.2,1) both}
+ @keyframes sobe{from{translate:0 40px}}
+ @keyframes cresce{from{scale:.85}}
+ .trilha .fita{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s ease-out}
+ .trilha.on .fita{stroke-dashoffset:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="marca" href="#topo">Henrique Dornelas</a>
+ <nav aria-label="Menu"><a href="#simulador">Simulador</a><a href="#como">Como funciona</a><a href="#clientes" data-prova hidden>Sonhos realizados</a><a href="#duvidas">Dúvidas</a></nav>
+ <a class="bt" data-zap="Oi, Henrique! Vim pela sua página e quero saber mais sobre consórcio de imóveis."><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.600-6.100c-.3-.1-1.500-.7-1.700-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.800 6.800 0 0 1-3.400-3c-.3-.4.300-.4.700-1.300.1-.2 0-.300 0-.500l-.800-1.800c-.2-.5-.4-.4-.6-.4h-.500c-.2 0-.5.1-.7.3a2.900 2.900 0 0 0-.9 2.200c0 1.300.9 2.500 1.100 2.700.1.2 1.900 2.900 4.600 4 1.700.7 2.300.8 3.200.6.500-.1 1.500-.6 1.700-1.200s.2-1.100.2-1.200-.300-.300-.500-.400Z"/></svg> WhatsApp</a>
+</div></header>
+
+<main>
+<section class="hero escuro" id="topo"><div class="wrap">
+ <div class="hero-t">
+  <h1>Sua casa <b>própria</b><small>através do consórcio de imóveis</small></h1>
+  <p>Você me conta qual imóvel quer e quanto cabe no seu mês. Eu procuro o grupo, faço a conta e te explico tudo antes de você assinar.</p>
+  <div class="pos"><a class="bt" href="#simulador">Simular agora <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="lk" href="#como">Ver como funciona</a></div>
+ </div>
+ <div class="hero-f"><div class="disco"></div><img class="eu" src="assets/henrique.webp" width="817" height="1178" alt="Henrique Dornelas, de blazer claro e braços cruzados"><img class="casa" src="assets/casa.webp" width="1400" height="933" alt="Casa de dois andares com garagem e jardim"></div>
+</div></section>
+
+<section class="sonho claro"><div class="wrap">
+ <h2>Qual sonho a gente vai planejar junto?</h2>
+ <div class="duo">
+  <div class="op"><img src="assets/comprar.webp" alt="Casal com a chave na mão entre caixas de mudança" loading="lazy"><h3>Comprar</h3><p>Toca no que você quer e já começa a simulação.</p><div class="pos"><a class="bt" href="#simulador" data-tipo="Casa">Casa <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="bt" href="#simulador" data-tipo="Apartamento">Apartamento <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+  <div class="op"><svg class="planta" viewBox="0 0 600 470" preserveAspectRatio="xMidYMin slice" fill="none" aria-hidden="true"><g stroke="#2b6049" stroke-width="1"><path d="M0 0V470"/><path d="M30 0V470"/><path d="M60 0V470"/><path d="M90 0V470"/><path d="M120 0V470"/><path d="M150 0V470"/><path d="M180 0V470"/><path d="M210 0V470"/><path d="M240 0V470"/><path d="M270 0V470"/><path d="M300 0V470"/><path d="M330 0V470"/><path d="M360 0V470"/><path d="M390 0V470"/><path d="M420 0V470"/><path d="M450 0V470"/><path d="M480 0V470"/><path d="M510 0V470"/><path d="M540 0V470"/><path d="M570 0V470"/><path d="M600 0V470"/><path d="M0 0H600"/><path d="M0 30H600"/><path d="M0 60H600"/><path d="M0 90H600"/><path d="M0 120H600"/><path d="M0 150H600"/><path d="M0 180H600"/><path d="M0 210H600"/><path d="M0 240H600"/><path d="M0 270H600"/><path d="M0 300H600"/><path d="M0 330H600"/><path d="M0 360H600"/><path d="M0 390H600"/><path d="M0 420H600"/><path d="M0 450H600"/></g><g stroke="#FCF5E3" stroke-width="7" stroke-linecap="square"><path d="M120 60H480V300H330M270 300H120V210M120 150V60M300 60V120M300 180V300M300 210H360M420 210H480M120 180H210"/></g><g stroke="#33D276" stroke-width="3"><path d="M270 300V360A60 60 0 0 0 330 300M300 120H240A60 60 0 0 0 300 180M360 210V150A60 60 0 0 1 420 210"/><path d="M120 28H480M120 18V38M480 18V38M512 60V300M502 60H522M502 300H522"/><rect x="402" y="78" width="60" height="84" rx="6"/><path d="M402 100H462"/><path d="M145 82H235V112H145z"/></g></svg><h3>Construir</h3><p>Pra quem quer levantar a casa do seu jeito.</p><div class="pos"><a class="bt" href="#simulador" data-tipo="Terreno">Terreno <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="bt" href="#simulador" data-tipo="Construção">Construção <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+ </div>
+</div></section>
+
+<section class="sim escuro" id="simulador"><div class="wrap">
+ <div><h2>Monte a sua simulação</h2>
+  <p>São quatro perguntas rápidas. As respostas chegam no meu WhatsApp, e eu volto com os grupos e as parcelas.</p>
+  <ul class="resumo" id="resumo"></ul></div>
+ <div class="mago"><div class="prog" id="prog" role="progressbar" aria-label="Progresso da simulação" aria-valuemin="1" aria-valuemax="5"><span></span></div><div id="passo" style="display:flex;flex-direction:column;flex:1"></div></div>
+</div></section>
+
+<section class="jeitos claro"><div class="wrap">
+ <div class="cab"><h2>Dois jeitos de começar</h2><p>Os dois levam à mesma contemplação, por sorteio ou por lance. O que muda é quanto você paga antes e depois dela. O desenho é só pra ilustrar.</p></div>
+ <div class="jt">
+  <article><div class="gr" aria-hidden="true"><i style="height:70%"></i><i style="height:70%"></i><i style="height:70%"></i><i style="height:70%"></i><i style="height:70%"></i><i style="height:70%"></i><i class="c"><svg viewBox="0 0 34 34" fill="none" stroke="#113527" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="22" r="8"/><path d="M18 16L30 4M25 9l4 4"/></svg></i><i style="height:70%"></i><i style="height:70%"></i><i style="height:70%"></i><i style="height:70%"></i><i style="height:70%"></i><i style="height:70%"></i><i style="height:70%"></i><i style="height:70%"></i></div><div class="gl"><span>Até a contemplação</span><span>Depois dela</span></div><h3>Parcela cheia</h3><p>Você paga a parcela completa desde o primeiro mês e continua com ela depois da contemplação. Muda só o reajuste previsto em contrato.</p><a class="bt" href="#simulador" data-parcela="Parcela cheia">Simular com parcela cheia</a></article>
+  <article><div class="gr" aria-hidden="true"><i style="height:40%"></i><i style="height:40%"></i><i style="height:40%"></i><i style="height:40%"></i><i style="height:40%"></i><i style="height:40%"></i><i class="c"><svg viewBox="0 0 34 34" fill="none" stroke="#113527" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="22" r="8"/><path d="M18 16L30 4M25 9l4 4"/></svg></i><i style="height:92%"></i><i style="height:92%"></i><i style="height:92%"></i><i style="height:92%"></i><i style="height:92%"></i><i style="height:92%"></i><i style="height:92%"></i><i style="height:92%"></i></div><div class="gl"><span>Até a contemplação</span><span>Depois dela</span></div><h3>Meia parcela</h3><p>Você começa pagando menos, até ser contemplado. Depois, o que ficou de fora é recalculado e dividido nas parcelas que faltam, então elas ficam maiores.</p><a class="bt" href="#simulador" data-parcela="Meia parcela">Simular com meia parcela</a></article>
+ </div>
+</div></section>
+
+<section class="passos claro" id="como"><div class="wrap">
+ <h2>Do primeiro mês até a chave</h2>
+ <svg class="trilha" id="trilha" viewBox="0 0 1200 250" fill="none" aria-hidden="true">
+  <path class="fita" pathLength="1" d="M-400 150 C-200 150 -60 60 110 130 S380 235 600 140 S880 60 1010 130 S1300 220 1700 120" stroke="#33D276" stroke-width="34"/>
+  <g transform="translate(40,62)"><circle cx="64" cy="64" r="64" fill="#113527"/><path d="M38 46h52M38 64h52M38 82h30" stroke="#FCF5E3" stroke-width="9" stroke-linecap="round"/></g>
+  <g transform="translate(432,62)"><circle cx="64" cy="64" r="64" fill="#113527"/><path d="M64 30l10 22 24 3-18 16 5 24-21-12-21 12 5-24-18-16 24-3z" fill="#33D276"/></g>
+  <g transform="translate(826,44)" stroke="#113527" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M20 70v78h108V70L74 22z" fill="#fff"/><path d="M0 84L74 16l74 68M58 148v-44h32v44"/></g>
+ </svg>
+ <div class="ps">
+  <div><h3>Você entra no grupo</h3><p>A gente escolhe junto o valor da carta e a parcela que cabe no seu mês, com folga.</p></div>
+  <div><h3>Participa todo mês</h3><p>A contemplação sai por sorteio ou por lance. O lance aumenta a sua chance, mas ninguém pode garantir a data.</p></div>
+  <div><h3>Compra o imóvel</h3><p>Contemplado, você escolhe o imóvel, a administradora analisa a documentação e você segue pra compra.</p></div>
+ </div>
+</div></section>
+
+<section class="prova escuro" id="clientes" data-prova hidden>
+ <div class="wrap cab"><h2>Sonhos realizados</h2><div class="setas"><button type="button" aria-label="Anterior" data-d="-1">←</button><button type="button" aria-label="Próximo" data-d="1">→</button></div></div>
+ <div class="car" id="car" tabindex="0" aria-label="Fotos de clientes"></div>
+</section>
+
+<section class="eu-s escuro" id="quem"><div class="wrap">
+ <h2>Quem fala com você sou eu</h2>
+ <div><p>Meu nome é Henrique Dornelas e eu trabalho com consórcio de imóveis. Atendo o Brasil todo, pelo WhatsApp ou por ligação.</p>
+ <p>Primeiro eu entendo o que você precisa. Depois procuro o grupo que combina com o seu prazo e com o seu bolso. Se o consórcio não for o melhor caminho pra você, eu falo.</p>
+ <a class="bt" data-zap="Oi, Henrique! Vim pela sua página e queria conversar com você sobre consórcio de imóveis."><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.600-6.100c-.3-.1-1.500-.7-1.700-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.800 6.800 0 0 1-3.400-3c-.3-.4.300-.4.700-1.300.1-.2 0-.300 0-.500l-.800-1.800c-.2-.5-.4-.4-.6-.4h-.500c-.2 0-.5.1-.7.3a2.900 2.900 0 0 0-.9 2.200c0 1.300.9 2.500 1.100 2.700.1.2 1.900 2.900 4.600 4 1.700.7 2.300.8 3.200.6.500-.1 1.500-.6 1.700-1.200s.2-1.100.2-1.200-.300-.300-.500-.400Z"/></svg> Falar com o Henrique</a></div>
+</div></section>
+
+<section class="duv claro" id="duvidas"><div class="wrap">
+ <div><h2>Dúvidas frequentes</h2><p>Não achou a sua? Me pergunta direto.</p><a class="bt" data-zap="Oi, Henrique! Vim pela sua página e tenho uma dúvida sobre consórcio de imóveis."><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.600-6.100c-.3-.1-1.500-.7-1.700-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.800 6.800 0 0 1-3.400-3c-.3-.4.300-.4.700-1.300.1-.2 0-.300 0-.500l-.800-1.800c-.2-.5-.4-.4-.6-.4h-.500c-.2 0-.5.1-.7.3a2.900 2.900 0 0 0-.9 2.200c0 1.300.9 2.500 1.100 2.700.1.2 1.900 2.900 4.600 4 1.700.7 2.300.8 3.200.6.500-.1 1.500-.6 1.700-1.200s.2-1.100.2-1.200-.300-.300-.500-.400Z"/></svg> Tirar minha dúvida</a></div>
+ <div>
+  <details open><summary>O consórcio é seguro?</summary><p>A administradora precisa de autorização do Banco Central, que também fiscaliza o setor. Antes de você assinar, eu te mostro qual é a administradora e como conferir no site do Banco Central.</p></details>
+  <details><summary>O que é consórcio e como funciona?</summary><p>É um grupo de pessoas que se junta pra comprar. Todo mês cada uma paga a sua parcela, e algumas são contempladas com a carta de crédito, por sorteio ou por lance. Até o fim do grupo, todos os participantes recebem o crédito.</p></details>
+  <details><summary>Qual a diferença pro financiamento?</summary><p>No financiamento, a chave vem antes e você paga juros. No consórcio não tem juros, tem o custo do serviço, e a chave vem depois da contemplação.</p></details>
+  <details><summary>Quanto tempo demora pra ser contemplado?</summary><p>Pode ser no começo, no meio ou no fim do grupo. Dá pra montar uma estratégia de lance pra aumentar a sua chance, mas não existe data garantida.</p></details>
+  <details><summary>A parcela muda?</summary><p>Sim. Ela tem reajuste previsto em contrato, e o valor da carta é reajustado junto. Por isso a gente escolhe uma parcela com folga.</p></details>
+  <details><summary>Serve pra terreno e construção?</summary><p>Em geral, sim. As condições mudam de um grupo pra outro, então eu confiro a regra do seu antes de você entrar.</p></details>
+ </div>
+</div></section>
+</main>
+
+<footer class="escuro"><div class="wrap">
+ <div><a class="ig" href="https://www.instagram.com/ohenriquedornelas/" target="_blank" rel="noopener">@ohenriquedornelas</a></div>
+ <small>Esta página não guarda os seus dados. As respostas do simulador vão direto pro WhatsApp, e só quando você envia a mensagem. Fotos de imóveis e do casal ilustrativas. A contemplação acontece por sorteio ou lance, sem data garantida.</small>
+</div></footer>
+<nav class="abas" aria-label="Atalhos"><a href="#simulador"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.500"/><circle cx="8" cy="17" r="2.500"/></svg>Simular</a><a href="#como"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M6 9v11h12V9M10 20v-6h4v6"/></svg>Passos</a><a href="#clientes" data-prova hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.800A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/></svg>Clientes</a><a href="#duvidas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.300-1 .8-1 1.700M12 16.800v.1"/></svg>Dúvidas</a><a class="z" data-zap="Oi, Henrique! Vim pela sua página e quero saber mais sobre consórcio de imóveis."><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.600-6.100c-.3-.1-1.500-.7-1.700-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.800 6.800 0 0 1-3.400-3c-.3-.4.300-.4.700-1.300.1-.2 0-.300 0-.500l-.800-1.800c-.2-.5-.4-.4-.6-.4h-.500c-.2 0-.5.1-.7.3a2.900 2.900 0 0 0-.9 2.200c0 1.300.9 2.500 1.100 2.700.1.2 1.900 2.900 4.600 4 1.700.7 2.300.8 3.200.6.500-.1 1.500-.6 1.700-1.200s.2-1.100.2-1.200-.300-.300-.500-.400Z"/></svg>WhatsApp</a></nav>
+
+<script>
+/* ===== O QUE MUDAR AQUI ===== */
+const WHATSAPP = '5531999106115';
+// Com clientes na lista, o carrossel usa as fotos. Coloque a foto em assets/clientes/.
+// Exemplo: {foto:'assets/clientes/ana.webp', nome:'Ana e Paulo', texto:'Compraram o primeiro apartamento.'}
+const CLIENTES = [];
+// Com a lista vazia, a seção de clientes e o item do menu ficam escondidos.
+/* ============================ */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const zap=t=>'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t);
+$$('[data-zap]').forEach(a=>{a.href=zap(a.dataset.zap);a.target='_blank';a.rel='noopener'});
+
+const D={Casa:'<path d="M5 18L19 6l14 12M9 16v16h20V16M16 32v-9h6v9"/>',Apartamento:'<path d="M9 33V6h20v27M5 33h28M15 13h1M22 13h1M15 19h1M22 19h1M17 33v-7h4v7"/>',Terreno:'<path d="M12 21L4 33h30l-8-12M19 27s-8-7-8-13a8 8 0 0 1 16 0c0 6-8 13-8 13z"/><circle cx="19" cy="14" r="2.500"/>',Construção:'<path d="M5 33h28M9 33V17h20v16M9 25h20M16 17v8M23 25v8M19 5v12M13 10l6-5 6 5"/>'};
+const PASSOS=[
+ {k:'tipo',nome:'Imóvel',t:'O que você quer?',o:[['Casa'],['Apartamento'],['Terreno'],['Construção']]},
+ {k:'valor',nome:'Valor',t:'Quanto custa, mais ou menos?',s:'Arrasta até chegar perto. Depois a gente acerta.'},
+ {k:'parcela',nome:'Começo',t:'Como prefere começar?',um:1,o:[['Meia parcela','Paga menos até a contemplação e recalcula depois'],['Parcela cheia','Paga a parcela completa desde o primeiro mês'],['Ainda não sei','Eu te mostro as duas contas']]},
+ {k:'reserva',nome:'Guardado',t:'Já tem dinheiro guardado?',s:'Ele pode virar lance, que aumenta a sua chance.',um:1,o:[['Ainda não'],['Tenho um pouco'],['Tenho uma boa reserva']]},
+ {k:'fim',nome:'Enviar',t:'Pronto. Agora é só enviar.',s:'Toca no botão e o seu WhatsApp abre com a mensagem escrita.'}];
+const est={};let n=0,valor=300,nome='';
+const dinheiro=()=>valor>=1000?'R$ 1 milhão ou mais':`R$ ${valor} mil`;
+const grande=()=>valor>=1000?'<i>R$</i>1<i>milhão ou +</i>':`<i>R$</i>${valor}<i>mil</i>`;
+function resumo(){
+ $('#resumo').innerHTML=PASSOS.slice(0,4).map((p,i)=>`<li class="${est[p.k]?'ok':''} ${i===n?'ag':''}"><button type="button" data-i="${i}" ${est[p.k]||i===n?'':'disabled'}><i></i>${p.nome}<b>${est[p.k]||''}</b></button></li>`).join('');
+ $('#prog').setAttribute('aria-valuenow',n+1);$('#prog span').style.width=(n+1)*20+'%';
+}
+function ir(i,foco=true){
+ n=i;const p=PASSOS[n],c=$('#passo');
+ let h=`<h3 tabindex="-1">${p.t}</h3>${p.s?`<p>${p.s}</p>`:''}`;
+ if(p.o)h+=`<div class="esc ${p.um?'um':''}">`+p.o.map(([o,d])=>`<button type="button" data-o="${o}" aria-pressed="${est[p.k]===o}">${D[o]?`<svg viewBox="0 0 38 38" fill="none" stroke="#113527" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${D[o]}</svg>`:''}<span>${o}${d?`<small>${d}</small>`:''}</span></button>`).join('')+'</div>';
+ if(p.k==='valor')h+=`<div class="v" id="v">${grande()}</div><input type="range" id="valor" aria-label="Valor do imóvel" min="80" max="1000" step="10" value="${valor}"><div class="faixa"><span>R$ 80 mil</span><span>R$ 1 milhão ou mais</span></div>`;
+ if(p.k==='fim')h+=`<label for="nome">Seu primeiro nome</label><input type="text" id="nome" autocomplete="given-name" maxlength="40"><p class="nota">A parcela depende do grupo e tem reajuste. Por isso eu te mando a conta certa, e não um valor de vitrine.</p>`;
+ h+=`<div class="pe">${n?'<button type="button" class="volta" data-v>Voltar</button>':'<span></span>'}${p.k==='valor'?'<button type="button" class="bt" data-c>Continuar</button>':''}${p.k==='fim'?'<button type="button" class="bt" data-e>'+$('.abas .z svg').outerHTML+'Receber no WhatsApp</button>':''}</div>`;
+ c.innerHTML=h;resumo();if(foco)c.querySelector('h3').focus({preventScroll:true});
+ const v=$('#valor');if(v){const f=()=>{valor=+v.value;$('#v').innerHTML=grande();v.style.setProperty('--p',(valor-80)/920*100+'%');v.setAttribute('aria-valuetext',dinheiro())};v.oninput=f;f()}
+ const m=$('#nome');if(m){m.value=nome;m.oninput=()=>nome=m.value.trim()}
+}
+const falta=()=>{const i=PASSOS.findIndex(p=>!est[p.k]);return i<0?4:i};
+$('#passo').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.o){est[PASSOS[n].k]=b.dataset.o;ir(falta())}
+ else if('c'in b.dataset){est.valor=dinheiro();ir(falta())}
+ else if('v'in b.dataset)ir(n-1);
+ else if('e'in b.dataset)window.open(zap(`Oi, Henrique! ${nome?'Meu nome é '+nome+'. ':''}Fiz a simulação na sua página:\n\nImóvel: ${est.tipo}\nValor: ${est.valor}\nComo quero começar: ${est.parcela}\nDinheiro guardado: ${est.reserva}\n\nPode me mandar as opções?`),'_blank','noopener');
+});
+$('#resumo').addEventListener('click',e=>{const b=e.target.closest('button');if(b)ir(+b.dataset.i)});
+$$('[data-tipo],[data-parcela]').forEach(a=>a.addEventListener('click',()=>{if(a.dataset.tipo)est.tipo=a.dataset.tipo;else est.parcela=a.dataset.parcela;ir(falta(),false)}));
+ir(0,false);
+// no celular, os botões de simular param direto na pergunta
+$$('a[href="#simulador"]').forEach(a=>a.addEventListener('click',e=>{if(innerWidth<=900){e.preventDefault();$('.mago').scrollIntoView()}}));
+
+const car=$('#car'),txt=(t,c)=>{const e=document.createElement(t);e.textContent=c;return e};
+if(CLIENTES.length){$$('[data-prova]').forEach(e=>e.hidden=false);CLIENTES.forEach(c=>{const f=document.createElement('article');f.className='cli';const i=new Image;i.src=c.foto;i.alt='Henrique com '+c.nome;i.loading='lazy';const d=document.createElement('div');d.className='t';d.append(txt('b',c.nome),txt('span',c.texto));f.append(i,d);car.append(f)});}
+$$('.setas button').forEach(b=>b.onclick=()=>car.scrollBy({left:b.dataset.d*360,behavior:'smooth'}));
+
+const ob=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.35});ob.observe($('#trilha'));
+const secs=$$('main section:not([hidden])');
+function aba(){
+ let s=secs[0];secs.forEach(x=>{if(x.getBoundingClientRect().top<innerHeight*.45)s=x});
+ $$('nav a[href^="#"]').forEach(a=>{const l=a.getAttribute('href')==='#'+s.id;a.classList.toggle('on',l);l?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});
+}
+addEventListener('scroll',aba,{passive:true});addEventListener('resize',aba);aba();
+</script>
+</body></html>
